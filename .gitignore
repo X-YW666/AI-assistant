@@ -1,0 +1,28 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python运行缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE个人配置
+.idea/
+.vscode/
+
+# 安装包、压缩包
+*.exe
+*.zip
+*.7z
+
+# 敏感配置文件（密钥、接口地址）
+models_config.json
+db_conf.py
+.env
+
+# 运行产生的数据文件
+*.db
+data/
+upload_file/
